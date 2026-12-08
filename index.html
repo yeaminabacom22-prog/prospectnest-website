@@ -1,98 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ProspectNest helps businesses grow with B2B lead generation, LinkedIn research, email list building, web research and virtual assistant support.">
-  <meta name="theme-color" content="#101d3a">
-  <title>ProspectNest | Smart Research. Better Leads. Stronger Growth.</title>
-  <style>
-    :root{--navy:#101d3a;--blue:#2454a6;--orange:#f28b35;--ink:#17233b;--muted:#647089;--pale:#f4f7fc;--white:#fff;--line:#e4e9f2}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
-    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:25px;color:var(--navy);letter-spacing:-.8px}.brand span{color:var(--orange)}
-    nav{display:flex;gap:25px;align-items:center;font-size:14px;font-weight:700;color:#35415a}nav a:hover{color:var(--blue)}
-    .btn{display:inline-block;background:var(--orange);color:#17233b;padding:13px 21px;border-radius:8px;font-weight:800;border:0;cursor:pointer}.btn:hover{filter:brightness(.96)}
-    .hero{background:linear-gradient(120deg,#101d3a 0%,#19366b 100%);color:white;padding:92px 0 86px;overflow:hidden}
-    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}.eyebrow{color:#ffc18b;font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-    h1{font-size:clamp(40px,5.6vw,65px);line-height:1.08;letter-spacing:-2px;margin:17px 0 22px}.hero p{font-size:18px;color:#dce5f5;max-width:620px;margin:0 0 30px}
-    .hero .btn{margin-right:12px}.btn-outline{display:inline-block;border:1px solid #a9bad9;color:#fff;padding:12px 20px;border-radius:8px;font-weight:700}
-    .visual{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:28px;box-shadow:0 25px 60px #07132955}
-    .visual h3{margin:0 0 18px;font-size:18px}.metric{background:#fff;color:var(--navy);padding:17px 18px;border-radius:12px;margin:12px 0;display:flex;justify-content:space-between;align-items:center;font-weight:700}.metric b{color:var(--blue);font-size:20px}.spark{color:var(--orange);font-size:22px}
-    section{padding:78px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.section-head h2{font-size:36px;line-height:1.2;margin:0 0 13px;color:var(--navy);letter-spacing:-1px}.section-head p{color:var(--muted);margin:0}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-panel{background:var(--pale);padding:32px;border-radius:18px;border-left:5px solid var(--orange)}
-    .about-panel h3{margin-top:0;color:var(--navy)}.checklist{padding:0;list-style:none}.checklist li{margin:12px 0}.checklist li:before{content:"✓";color:#1c8b67;font-weight:bold;margin-right:10px}
-    .services{background:var(--pale)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;padding:26px;border:1px solid var(--line);border-radius:15px;box-shadow:0 8px 24px #10234a08}.card .icon{font-size:28px}.card h3{color:var(--navy);font-size:19px;margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
-    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:3px solid var(--orange);padding:20px 16px;background:#fff;box-shadow:0 8px 24px #10234a08;border-radius:0 0 12px 12px}.step b{font-size:13px;color:var(--blue);letter-spacing:1px}.step h3{margin:8px 0;color:var(--navy);font-size:18px}.step p{margin:0;color:var(--muted);font-size:14px}
-    .cta{background:var(--navy);color:white;text-align:center;padding:66px 20px;border-radius:22px}.cta h2{font-size:34px;margin:0 0 12px}.cta p{color:#d3dced;margin:0 auto 25px;max-width:650px}
-    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}.contact-info{background:var(--pale);padding:30px;border-radius:16px}.contact-info h3{color:var(--navy);margin-top:0}.contact-info p{color:var(--muted)}
-    form{display:grid;gap:13px}input,textarea{width:100%;padding:14px;border:1px solid #d8dfeb;border-radius:8px;font:inherit}textarea{min-height:130px;resize:vertical}input:focus,textarea:focus{outline:2px solid #b8c9e9;border-color:var(--blue)}
-    footer{background:#0b1429;color:#d5deed;padding:28px 0;text-align:center;font-size:13px}footer strong{color:white}
-    @media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.hero{padding:70px 0}.visual{max-width:500px}}
-    @media(max-width:520px){.cards,.steps{grid-template-columns:1fr}.hero .btn{margin-bottom:12px}section{padding:58px 0}.section-head h2{font-size:30px}.nav{height:66px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ProspectNest provides B2B lead generation, LinkedIn research, email list building, company research, data management and virtual assistant support.">
+<meta name="theme-color" content="#101d3a">
+<title>ProspectNest | Smart Research. Better Leads. Stronger Growth.</title>
+<style>
+:root{--navy:#101d3a;--blue:#2454a6;--orange:#f28b35;--ink:#17233b;--muted:#65718a;--pale:#f4f7fc;--line:#e4e9f2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.7;background:#fff}a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:25px;font-weight:800;color:var(--navy);letter-spacing:-.8px}.brand span{color:var(--orange)}nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:700;color:#35415a}nav a:hover,.social a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#17233b;padding:12px 20px;border-radius:8px;font-weight:800;border:0;cursor:pointer}.btn.secondary{background:transparent;color:#fff;border:1px solid #b9c7df}.hero{background:linear-gradient(120deg,#101d3a,#1d407d);color:#fff;padding:94px 0 88px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:#f7b77d}.hero h1{font-size:clamp(39px,5.5vw,64px);line-height:1.1;letter-spacing:-1.8px;margin:18px 0}.hero p{max-width:650px;color:#dce5f5;font-size:18px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-panel{padding:30px;border:1px solid #ffffff30;background:#ffffff0d;border-radius:20px}.hero-panel h3{margin-top:0}.hero-item{display:flex;justify-content:space-between;gap:15px;background:#fff;color:var(--navy);padding:14px 17px;border-radius:10px;margin:12px 0;font-weight:700}.hero-item b{color:var(--blue)}
+section{padding:78px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 42px}.section-head h2{font-size:36px;line-height:1.2;color:var(--navy);margin:0 0 12px}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.about-copy h2{font-size:36px;line-height:1.2;color:var(--navy);margin:10px 0 18px}.about-copy p{color:var(--muted)}.about-box{background:var(--pale);border-left:5px solid var(--orange);padding:30px;border-radius:14px}.about-box h3{margin-top:0;color:var(--navy)}.pill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.pill{background:#fff;border:1px solid var(--line);padding:7px 11px;border-radius:30px;font-size:13px;font-weight:700;color:#34415a}
+.services{background:var(--pale)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;padding:25px;border:1px solid var(--line);border-radius:14px}.card .icon{font-size:27px}.card h3{font-size:18px;color:var(--navy);margin:10px 0 6px}.card p{font-size:14px;color:var(--muted);margin:0}
+.leadership{display:grid;grid-template-columns:340px 1fr;gap:42px;align-items:center;max-width:900px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 14px 38px #10234a0b}.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:14px;background:var(--pale)}.leadership h3{font-size:28px;color:var(--navy);margin:5px 0}.role{color:var(--blue);font-weight:800;letter-spacing:1px;text-transform:uppercase;font-size:13px}.leadership p{color:var(--muted)}.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.social a{border:1px solid var(--line);padding:9px 13px;border-radius:8px;font-weight:700;font-size:14px}.social a.primary{background:#eaf2ff;border-color:#d5e4ff;color:#1454a0}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{padding:20px;border-top:3px solid var(--orange);background:#fff;box-shadow:0 8px 24px #10234a08;border-radius:0 0 12px 12px}.step b{font-size:12px;color:var(--blue);letter-spacing:1px}.step h3{margin:7px 0;color:var(--navy)}.step p{font-size:14px;color:var(--muted);margin:0}
+.cta{background:var(--navy);color:#fff;text-align:center;padding:60px 22px;border-radius:20px}.cta h2{font-size:34px;margin:0 0 10px}.cta p{max-width:680px;margin:0 auto 22px;color:#d3dced}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact-card{padding:28px;background:var(--pale);border-radius:15px}.contact-card h3{color:var(--navy);margin-top:0}.contact-row{margin:14px 0;color:var(--muted);overflow-wrap:anywhere}.contact-row strong{display:block;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:.6px}.contact-row a{color:var(--blue);font-weight:700}.contact-note{font-size:13px;color:var(--muted)}
+footer{background:#0b1429;color:#d5deed;padding:30px 0;text-align:center;font-size:13px}footer strong{color:#fff}.footer-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:12px}.footer-links a{color:#fff}
+@media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.leadership{grid-template-columns:1fr;max-width:520px}.portrait{max-height:470px}.hero{padding:70px 0}}
+@media(max-width:520px){.cards,.process{grid-template-columns:1fr}section{padding:58px 0}.section-head h2,.about-copy h2{font-size:30px}.nav{min-height:66px}.leadership{padding:16px}.hero h1{letter-spacing:-1px}}
+</style>
 </head>
 <body>
 <header><div class="container nav">
-  <a class="brand" href="#home">Prospect<span>Nest</span></a>
-  <nav><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our Process</a><a href="#contact">Contact</a></nav>
-  <a class="btn" href="#contact">Let's Talk</a>
+<a class="brand" href="#home">Prospect<span>Nest</span></a>
+<nav><a href="#about">About Us</a><a href="#services">Services</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Let's Talk</a>
 </div></header>
 <main>
 <section class="hero" id="home"><div class="container hero-grid">
-  <div><div class="eyebrow">Research that moves business forward</div>
-    <h1>Find the right prospects. Build stronger growth.</h1>
-    <p>ProspectNest helps businesses identify potential clients, organize reliable business data, and create better opportunities through focused research and lead generation.</p>
-    <a class="btn" href="#contact">Discuss Your Project</a><a class="btn-outline" href="#services">Explore Services</a>
-  </div>
-  <div class="visual"><h3>Practical business support</h3>
-    <div class="metric"><span>Targeted B2B research</span><b>01</b></div>
-    <div class="metric"><span>Accurate contact data</span><b>02</b></div>
-    <div class="metric"><span>Organized lead lists</span><b>03</b></div>
-    <div class="metric"><span>Reliable ongoing support</span><span class="spark">↗</span></div>
-  </div>
-</div></section>
+<div><div class="eyebrow">Smart Research. Better Leads. Stronger Growth.</div>
+<h1>Build better connections. Grow with confidence.</h1>
+<p>ProspectNest is a business research and lead generation company helping organizations identify relevant prospects, connect with decision-makers, and organize accurate business information.</p>
+<div class="hero-actions"><a class="btn" href="#contact">Discuss Your Requirements</a><a class="btn secondary" href="#services">Explore Our Services</a></div></div>
+<div class="hero-panel"><h3>Business growth support</h3>
+<div class="hero-item"><span>Targeted B2B lead research</span><b>01</b></div>
+<div class="hero-item"><span>Decision-maker identification</span><b>02</b></div>
+<div class="hero-item"><span>Accurate business data</span><b>03</b></div>
+<div class="hero-item"><span>Reliable virtual assistance</span><b>↗</b></div>
+</div></div></section>
+
 <section id="about"><div class="container about-grid">
-  <div><div class="eyebrow" style="color:#2454a6">About ProspectNest</div><h2 style="font-size:36px;line-height:1.2;color:#101d3a">Research, accuracy, and support for your next opportunity.</h2>
-    <p style="color:#647089">ProspectNest is a business research and lead generation service supporting companies that want to reach relevant prospects and keep their business information organized. We focus on clear requirements, careful research, and dependable delivery.</p>
-    <ul class="checklist"><li>Research tailored to your target market</li><li>Structured and organized information</li><li>Clear communication throughout the project</li></ul>
-  </div>
-  <div class="about-panel"><h3>Our commitment</h3><p>We aim to make prospect research simpler, save your team valuable time, and provide useful information that supports informed business development.</p><p><strong>Smart Research. Better Leads. Stronger Growth.</strong></p></div>
+<div class="about-copy"><div class="eyebrow" style="color:#2454a6">Who We Are</div><h2>A focused partner for research, lead generation, and business support.</h2>
+<p>ProspectNest helps businesses find the right companies and professionals to connect with. We support business development through structured B2B lead generation, LinkedIn research, email list building, web research, company research, data entry, and virtual assistant services.</p>
+<p>Our approach starts with understanding each client's target market and requirements. We then research relevant information, organize it clearly, and deliver it in a practical format that supports outreach and business development.</p>
+<p>Our goal is to make prospect research more organized, save valuable time, and help businesses focus on meaningful conversations and growth.</p>
+</div>
+<div class="about-box"><h3>Our Company</h3><p><strong>Company:</strong> ProspectNest</p><p><strong>Focus:</strong> B2B lead generation and business research support</p><p><strong>Working approach:</strong> Clear requirements, careful research, organized data, and dependable communication.</p><p><strong>Our promise:</strong> Smart Research. Better Leads. Stronger Growth.</p>
+<div class="pill-list"><span class="pill">Accuracy</span><span class="pill">Research</span><span class="pill">Clear Communication</span><span class="pill">Business Support</span></div></div>
 </div></section>
-<section class="services" id="services"><div class="container"><div class="section-head"><h2>Our Services</h2><p>Flexible research and business support to help your team focus on what matters.</p></div>
-  <div class="cards">
-    <article class="card"><div class="icon">🎯</div><h3>B2B Lead Generation</h3><p>Build targeted prospect lists based on your ideal customer profile, industry, location, and business criteria.</p></article>
-    <article class="card"><div class="icon">🔎</div><h3>LinkedIn Research</h3><p>Identify relevant companies and decision-makers using focused professional research.</p></article>
-    <article class="card"><div class="icon">✉️</div><h3>Email List Building</h3><p>Research and organize relevant business contact information for your outreach campaigns.</p></article>
-    <article class="card"><div class="icon">🌐</div><h3>Web & Company Research</h3><p>Collect and verify useful company details from relevant public online sources.</p></article>
-    <article class="card"><div class="icon">📊</div><h3>Data Entry & Management</h3><p>Enter, clean, format, and organize information in spreadsheets and business records.</p></article>
-    <article class="card"><div class="icon">🤝</div><h3>Virtual Assistant Support</h3><p>Get help with recurring online research, administrative tasks, and data organization.</p></article>
-  </div>
-</div></section>
-<section id="process"><div class="container"><div class="section-head"><h2>How We Work</h2><p>A straightforward process designed around your requirements.</p></div>
-  <div class="steps">
-    <div class="step"><b>STEP 01</b><h3>Understand</h3><p>We learn about your goals, target audience, and project requirements.</p></div>
-    <div class="step"><b>STEP 02</b><h3>Research</h3><p>We gather relevant information using your agreed criteria.</p></div>
-    <div class="step"><b>STEP 03</b><h3>Organize</h3><p>We structure the findings into a clear, usable format.</p></div>
-    <div class="step"><b>STEP 04</b><h3>Deliver</h3><p>We share the completed work and address agreed updates.</p></div>
-  </div>
-</div></section>
-<section><div class="container"><div class="cta"><h2>Ready to find your next opportunity?</h2><p>Tell us about your target market and business needs. Let's discuss how ProspectNest can support your team.</p><a class="btn" href="#contact">Contact ProspectNest</a></div></div></section>
-<section id="contact"><div class="container"><div class="section-head"><h2>Let's Connect</h2><p>Share a few details about your project and we'll be ready to discuss the next steps.</p></div>
-  <div class="contact-grid"><div class="contact-info"><h3>Start a conversation</h3><p>Looking for targeted leads, company research, or dependable data support? Send us a message with your requirements.</p><p><strong>Business:</strong> ProspectNest</p><p><strong>Founder:</strong> Yeamin Sultan</p><p><strong>Email:</strong> Replace this with your business email</p></div>
-  <form id="contactForm"><input id="name" placeholder="Your name" required><input id="email" type="email" placeholder="Your email address" required><input id="subject" placeholder="What service do you need?"><textarea id="message" placeholder="Tell us about your project..." required></textarea><button class="btn" type="submit">Prepare Email</button><small style="color:#647089">This form opens your email app. Add your business email in the website settings before publishing.</small></form></div>
-</div></section>
+
+<section class="services" id="services"><div class="container"><div class="section-head"><h2>Our Services</h2><p>Practical research and business support shaped around your target market and goals.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">🎯</div><h3>B2B Lead Generation</h3><p>Build targeted prospect lists based on industry, location, company size, and ideal customer criteria.</p></article>
+<article class="card"><div class="icon">🔎</div><h3>LinkedIn Research</h3><p>Identify relevant companies, professionals, and decision-makers through focused research.</p></article>
+<article class="card"><div class="icon">✉️</div><h3>Email List Building</h3><p>Research and organize relevant business contact information for professional outreach.</p></article>
+<article class="card"><div class="icon">🌐</div><h3>Web & Company Research</h3><p>Collect useful company details from relevant public online sources.</p></article>
+<article class="card"><div class="icon">📊</div><h3>Data Entry & Management</h3><p>Enter, clean, format, and organize business information in spreadsheets and records.</p></article>
+<article class="card"><div class="icon">🤝</div><h3>Virtual Assistant Services</h3><p>Get support with online research, administrative tasks, and recurring data organization.</p></article>
+</div></div></section>
+
+<section id="leadership"><div class="container"><div class="section-head"><h2>Founder & CEO</h2><p>Meet the person leading ProspectNest.</p></div>
+<div class="leadership"><img class="portrait" src="founder.jpg" alt="MD Yeamin Hossen, Founder and CEO of ProspectNest">
+<div><div class="role">Founder & Chief Executive Officer</div><h3>MD YEAMIN HOSSEN</h3>
+<p>Leading ProspectNest with a focus on B2B lead generation, LinkedIn research, web research, business contact research, data management, and dependable virtual assistant support.</p>
+<p>Connect with the Founder & CEO through the professional and social profiles below.</p>
+<div class="social"><a class="primary" href="https://www.linkedin.com/in/md-yeamin-hossan-80420643b/" target="_blank" rel="noopener">LinkedIn Profile</a><a href="https://www.facebook.com/share/1A2HyN8phq/" target="_blank" rel="noopener">Facebook Profile</a></div>
+</div></div></div></section>
+
+<section><div class="container"><div class="section-head"><h2>How We Work</h2><p>A straightforward process built around your business requirements.</p></div>
+<div class="process"><div class="step"><b>STEP 01</b><h3>Understand</h3><p>We learn about your goals, target audience, and project requirements.</p></div><div class="step"><b>STEP 02</b><h3>Research</h3><p>We gather relevant information using agreed criteria.</p></div><div class="step"><b>STEP 03</b><h3>Organize</h3><p>We structure findings into a clear and useful format.</p></div><div class="step"><b>STEP 04</b><h3>Deliver</h3><p>We share the completed work and address agreed updates.</p></div></div></div></section>
+
+<section><div class="container"><div class="cta"><h2>Let's create better business opportunities.</h2><p>Tell us about your target market and business needs. ProspectNest is ready to discuss how research and lead generation support can help your team.</p><a class="btn" href="#contact">Contact ProspectNest</a></div></div></section>
+
+<section id="contact"><div class="container"><div class="section-head"><h2>Contact ProspectNest</h2><p>Reach our company or contact the Founder & CEO directly.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3>Company Contact</h3>
+<div class="contact-row"><strong>Company Email</strong><a href="mailto:prospectnest.business@gmail.com">prospectnest.business@gmail.com</a></div>
+<div class="contact-row"><strong>LinkedIn Company Page</strong><a href="https://www.linkedin.com/company/prospectnest" target="_blank" rel="noopener">linkedin.com/company/prospectnest</a></div>
+<div class="contact-row"><strong>Company Name</strong>ProspectNest</div>
+</div>
+<div class="contact-card"><h3>Founder & CEO Contact</h3>
+<div class="contact-row"><strong>Name</strong>MD YEAMIN HOSSEN</div>
+<div class="contact-row"><strong>CEO Email</strong><a href="mailto:yeamin.my43@gmail.com">yeamin.my43@gmail.com</a></div>
+<div class="contact-row"><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/md-yeamin-hossan-80420643b/" target="_blank" rel="noopener">View CEO LinkedIn Profile</a></div>
+<p class="contact-note">For company enquiries, please use the ProspectNest company email. For direct matters, you may contact the Founder & CEO.</p>
+</div>
+</div></div></section>
 </main>
-<footer><div class="container"><strong>ProspectNest</strong> · Smart Research. Better Leads. Stronger Growth.<br>© <span id="year"></span> ProspectNest. All rights reserved.</div></footer>
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
-document.getElementById('contactForm').addEventListener('submit', function(e){
-  e.preventDefault();
-  const to = 'YOUR_BUSINESS_EMAIL@example.com';
-  const subject = encodeURIComponent(document.getElementById('subject').value || 'Website enquiry');
-  const body = encodeURIComponent('Name: '+document.getElementById('name').value+'\\nEmail: '+document.getElementById('email').value+'\\n\\n'+document.getElementById('message').value);
-  window.location.href = 'mailto:'+to+'?subject='+subject+'&body='+body;
-});
-</script>
+<footer><div class="container"><strong>ProspectNest</strong> · Smart Research. Better Leads. Stronger Growth.<div class="footer-links"><a href="https://www.linkedin.com/company/prospectnest" target="_blank" rel="noopener">Company LinkedIn</a><a href="mailto:prospectnest.business@gmail.com">Company Email</a><a href="https://www.facebook.com/share/1A2HyN8phq/" target="_blank" rel="noopener">Facebook</a></div><p>© <span id="year"></span> ProspectNest. All rights reserved.</p></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body></html>
